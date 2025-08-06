@@ -1,1 +1,22 @@
-/* Add styles here */
+body {
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: crimson;
+color: white;
+padding: 20px;
+}
+
+h1, h2{
+color:black;
+padding: 10px;
+border-radius: 5px;
+
+}
+
+img{
+width: 677px;
+height: auto;
+display: block;
+margin: 20px auto;
+border-radius: 10px;
+
+}
